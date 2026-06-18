@@ -1,6 +1,6 @@
 "use client";
 
-import { Company, bestRank } from "@/lib/data";
+import { Company } from "@/lib/data";
 import GradeBadge from "./GradeBadge";
 
 export type SortKey = "grade" | "cap" | "name";
@@ -53,11 +53,10 @@ export default function CompanyTable({
                 </td>
               </tr>
             ) : (
-              rows.slice(0, RANK_CAP).map((d) => {
-                const best = bestRank(d);
+              rows.slice(0, RANK_CAP).map((d, i) => {
                 return (
                   <tr className="row" key={d.biz ?? d.no}>
-                    <td className="num">{best !== null ? `${best}위` : "-"}</td>
+                    <td className="num">{i + 1}</td>
                     <td className="name">{d.name}</td>
                     <td>{d.ceo || ""}</td>
                     <td>{d.loc || ""}</td>
