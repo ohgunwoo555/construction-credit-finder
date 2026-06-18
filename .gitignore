@@ -1,0 +1,17 @@
+/node_modules
+/.next
+/out
+/build
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.vercel
+.env*.local
+
+# backups / temp / duplicate source bundles
+*.bak
+public/data/*.bak
+served_check.json
+~$*.xlsx
+files.zip
+/files/
